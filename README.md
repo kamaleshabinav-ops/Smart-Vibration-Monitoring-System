@@ -1,4 +1,4 @@
-# Smart-Vibartion-Monitoring-System
+# Smart-Vibration-Monitoring-System
 
 A beginner-friendly Arduino Uno and MPU6050 based system that detects and monitors vibrations from a DC motor, with real-time sensor readings and final RMS values displayed on the Serial Monitor.
 
