@@ -26,6 +26,11 @@ In this project, a small offset weight is attached to the DC motor shaft to crea
 5. The code calculates the final RMS value from the readings.
 6. The RMS value is displayed on the Serial Monitor, which helps in understanding the overall vibration level of the motor.
 
+A video of our working model 
+https://github.com/user-attachments/assets/d40a3040-b27b-441d-9ebb-84f9a890761a
+
+
+
 ## What I Learned
 
 - Basics of Arduino programming
@@ -42,7 +47,6 @@ In this project, a small offset weight is attached to the DC motor shaft to crea
 - Store the readings for analysis
 - Make a proper enclosure for the setup
 - Represent the readings as graph
-
 
 ## Note
 
