@@ -8,6 +8,10 @@ I am a first-year B.Tech Mechatronics student at SRMIST, and this is one of my f
 
 In this project, a small offset weight is attached to the DC motor shaft to create vibrations. The MPU6050 sensor measures these vibrations, and the Arduino Uno processes the readings and calculates the final RMS value.
 
+## Project Photo 
+<img width="450" height="600" alt="smart vibration system pic" src="https://github.com/user-attachments/assets/9c76f328-999d-4d9b-9237-236f3c97b6d5" />
+
+ 
 ## Components Used
 
 - Arduino Uno
